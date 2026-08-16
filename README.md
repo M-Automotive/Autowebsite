@@ -1,6 +1,6 @@
 # M-Automotive
 
-Statische website, zonder supabase voor M-Automotive (Papendrecht). Geen build-stap, geen
+Statische website voor M-Automotive (Papendrecht). Geen build-stap, geen
 dependencies: de bestanden in deze repo worden precies zo geserveerd.
 
 ## Structuur

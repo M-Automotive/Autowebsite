@@ -35,7 +35,7 @@
       ]
     },
     {
-      "source": "/assets/(.*)",
+      "source": "/(.*)\\.(jpg|png|woff2)",
       "headers": [
         {
           "key": "Cache-Control",
