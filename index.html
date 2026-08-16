@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M-Automotive | Mobiele autoservice vanuit Papendrecht</title>
+<meta name="description" content="Automonteur aan huis vanuit Papendrecht. Onderhoud, reparatie en diagnose op jouw locatie in Nederland, België en West-Duitsland. Prijzen vooraf duidelijk.">
+<link rel="canonical" href="https://www.m-automotive.eu/">
+<meta name="theme-color" content="#010101">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="M-Automotive">
+<meta property="og:title" content="M-Automotive | Automonteur aan huis vanuit Papendrecht">
+<meta property="og:description" content="Onderhoud, reparatie en diagnose op jouw oprit. Prijzen vooraf duidelijk, inclusief btw.">
+<meta property="og:url" content="https://www.m-automotive.eu/">
+<meta property="og:image" content="https://www.m-automotive.eu/assets/img/motorkap.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%23010101'/%3E%3Ctext x='90' y='128' font-family='Arial Black,Arial' font-size='110' font-weight='900' fill='%23E8232B' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23010101'/%3E%3Ctext x='16' y='23' font-family='Arial Black,Arial' font-size='20' font-weight='900' fill='%23E8232B' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/publicsans400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* lokaal gehoste lettertypen - geen externe verzoeken */
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/anton.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/plexmono400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/plexmono500.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/plexmono600.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/publicsans400.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/publicsans500.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/publicsans600.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/publicsans700.woff2) format('woff2')}
+:root{
+  --black:#010101;
+  --lift:#0E1113;
+  --rule-dark:#23282C;
+  --chrome:#C7CCD1;
+  --chrome-dim:#7E868D;
+  --chrome-faint:#8A9299;
+
+  --paper:#DEE2E3;
+  --paper-2:#E9EBEC;
+  --ink:#0C0F11;
+  --ink-soft:#3A4147;
+  --rule:#1A2024;
+
+  --red:#B5121B;
+  --red-br:#E8232B;
+
+  --maxw:1200px;
+  --pad:clamp(18px,4.5vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+  color:var(--ink);
+  font-family:'Public Sans',system-ui,sans-serif;
+  font-size:17px;line-height:1.58;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.disp{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:-.015em}
+.mono{font-family:'IBM Plex Mono',monospace}
+.lbl{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.11em;text-transform:uppercase}
+
+/* ===== NAV ===== */
+.nav{position:sticky;top:0;z-index:60;background:var(--black);border-bottom:1px solid var(--rule-dark)}
+.nav__in{display:flex;align-items:center;gap:28px;height:66px}
+.nav__brand{display:flex;align-items:center;gap:10px;font-family:'Anton',sans-serif;font-size:22px;letter-spacing:.005em;color:var(--chrome);white-space:nowrap}
+.nav__mark{height:40px;width:auto;flex:none}
+.nav__brand b{color:var(--red-br);font-weight:400}
+.nav__links{display:flex;gap:24px;margin-left:auto;font-size:14px;font-weight:500}
+.nav__links a{color:var(--chrome-dim);transition:color .15s}
+.nav__links a:hover{color:var(--chrome)}
+.nav .btn{margin-left:auto}
+.nav__links + .btn{margin-left:0}
+
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:'Public Sans',sans-serif;font-weight:700;
+  text-transform:uppercase;font-size:13.5px;letter-spacing:.06em;
+  padding:12px 20px;border:1px solid transparent;transition:background .15s,color .15s,border-color .15s;
+}
+.btn--red{background:var(--red);color:#fff}
+.btn--red:hover{background:var(--red-br)}
+.btn--wire{border-color:var(--rule-dark);color:var(--chrome)}
+.btn--wire:hover{border-color:var(--chrome)}
+.btn--ink{border-color:var(--ink);color:var(--ink)}
+.btn--ink:hover{background:var(--ink);color:var(--paper)}
+
+/* ===== HERO ===== */
+.hero{background:var(--black);background-image:none;color:var(--chrome);position:relative;overflow:hidden}
+.hero__in{display:grid;gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(48px,7vw,88px) 0 clamp(40px,5vw,64px)}
+@media(min-width:940px){.hero__in{grid-template-columns:1.08fr .92fr}}
+.hero .lbl{color:var(--chrome-faint)}
+.hero h1{font-size:clamp(38px,6.6vw,80px);margin:16px 0 20px;color:#F2F4F5;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--red-br)}
+.hero p{color:var(--chrome-dim);font-size:clamp(16px,1.7vw,19px);max-width:52ch}
+.hero__cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.hero__shot{justify-self:center;width:min(420px,86vw);margin:0}
+.hero__shot img{width:100%;height:auto;display:block;border:1px solid var(--rule-dark)}
+
+
+.strip{background:var(--black);border-top:1px solid var(--rule-dark);display:flex;flex-wrap:wrap}
+.strip__i{flex:1 1 190px;padding:16px var(--pad);border-right:1px solid var(--rule-dark)}
+.strip__i:last-child{border-right:0}
+.strip__k{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--chrome-dim)}
+.strip__v{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:14.5px;color:var(--chrome);margin-top:3px}
+
+/* ===== WERKBON ===== */
+.bon{border-top:3px solid var(--ink)}
+
+.sec{padding:clamp(40px,5.5vw,76px) 0 clamp(36px,5vw,64px)}
+.sec--rule{border-top:1px solid var(--rule)}
+.seclbl{display:flex;align-items:baseline;gap:16px;background:var(--ink);color:var(--paper);
+  padding:14px clamp(16px,2.2vw,22px);margin-bottom:26px;border-left:6px solid var(--red)}
+.seclbl b{font-family:'Anton',sans-serif;font-size:clamp(22px,3.4vw,30px);font-weight:400;line-height:1;color:var(--paper);opacity:.55}
+.seclbl span{font-family:'Anton',sans-serif;font-size:clamp(20px,3vw,28px);font-weight:400;
+  line-height:1;letter-spacing:.005em;text-transform:none}
+.sec h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:none;font-size:clamp(26px,3.8vw,44px);line-height:.96;letter-spacing:-.02em;max-width:18ch}
+.sec .intro{color:var(--ink-soft);max-width:60ch;margin-top:14px;font-size:16.5px}
+
+/* dienstregels */
+.lines{margin-top:34px;border-top:1px solid var(--rule);position:relative}
+.line{display:grid;grid-template-columns:auto 46px 1fr;gap:14px;align-items:start;padding:16px 12px 16px 4px;border-bottom:1px solid rgba(12,15,17,.22);transition:background .15s}
+.line:hover{background:var(--paper-2)}
+@media(min-width:820px){.line{grid-template-columns:auto 56px 1.05fr 1.25fr;align-items:baseline}}
+.tick{width:17px;height:17px;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:11px;font-weight:700;line-height:1;transform:translateY(3px)}
+.tick::before{content:'✓';color:var(--ink)}
+.line__n{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);letter-spacing:.06em;transform:translateY(2px)}
+.line__t{font-family:'Public Sans',sans-serif;font-weight:700;font-size:17px;letter-spacing:0}
+.line__d{color:var(--ink-soft);font-size:15.5px;grid-column:3/-1}
+@media(min-width:820px){.line__d{grid-column:auto}}
+
+.diag{margin-top:36px;background:var(--black);color:var(--chrome);display:grid;gap:18px;padding:clamp(24px,3.5vw,36px)}
+@media(min-width:860px){.diag{grid-template-columns:.85fr 1fr;align-items:center}}
+.diag__img{width:100%;height:auto;display:block}
+.diag h3{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(22px,3.2vw,32px);line-height:1.05;color:#F2F4F5;letter-spacing:-.01em}
+.diag h3 b{color:var(--red-br);font-weight:400}
+.diag p{color:var(--chrome-dim);font-size:16px;margin-top:10px;max-width:56ch}
+.diag p b{color:var(--chrome);font-weight:600}
+.stamp{
+  display:inline-block;margin-top:30px;transform:rotate(-4.5deg);
+  border:2.5px solid var(--red);color:var(--red);
+  padding:10px 18px 12px;
+  font-family:'Anton',sans-serif;font-weight:400;
+  text-transform:uppercase;letter-spacing:.03em;font-size:clamp(16px,2.4vw,24px);
+  box-shadow:inset 0 0 0 1.5px rgba(181,18,27,.35);
+  opacity:.92;
+}
+.stamp small{display:block;font-family:'IBM Plex Mono',monospace;font-style:normal;font-weight:500;font-size:12px;letter-spacing:.12em;margin-top:5px;opacity:.9}
+.stampwrap{display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:space-between}
+.stampwrap p{max-width:46ch;color:var(--ink-soft);font-size:15.5px;margin-top:26px}
+
+/* werkwijze */
+.flow{margin-top:34px;border-top:1px solid var(--rule)}
+.frow{display:grid;grid-template-columns:1fr;gap:8px;padding:24px 0;border-bottom:1px solid rgba(12,15,17,.22)}
+@media(min-width:820px){.frow{grid-template-columns:92px 1fr 1.35fr;gap:28px;align-items:baseline}}
+.frow__n{font-family:'Anton',sans-serif;font-weight:400;font-size:36px;color:var(--ink);line-height:1;opacity:.28}
+.frow h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:none;font-size:21px;letter-spacing:-.01em}
+.frow p{color:var(--ink-soft);font-size:16px}
+
+/* specificatie */
+.spec{margin-top:34px;display:grid;gap:clamp(26px,3.5vw,48px)}
+@media(min-width:960px){.spec{grid-template-columns:1.05fr .95fr;align-items:start}}
+.speclist{border-top:1px solid var(--rule)}
+.srow{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px solid rgba(12,15,17,.22)}
+.srow__l{font-weight:600;font-size:16.5px;white-space:nowrap}
+.srow__dots{flex:1;border-bottom:1px dotted rgba(12,15,17,.45);transform:translateY(-4px)}
+.srow__p{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:17px;white-space:nowrap}
+.srow__s{display:block;font-weight:400;font-size:14px;color:var(--ink-soft);white-space:normal;max-width:36ch;margin-top:2px}
+
+.margin-note{border-left:3px solid var(--ink);padding:14px 0 14px 16px;margin-top:24px;font-size:15px;color:var(--ink-soft)}
+.margin-note b{color:var(--ink);font-weight:600}
+
+/* meter */
+.meter{background:var(--ink);color:var(--chrome);padding:clamp(22px,3vw,30px)}
+.meter__lbl{font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--chrome-faint)}
+.meter h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:none;font-size:23px;letter-spacing:-.01em;color:#F0F2F3;margin-top:8px;line-height:1}
+.meter__sub{color:var(--chrome-dim);font-size:14.5px;margin-top:8px}
+.meter__out{border:1px solid var(--rule-dark);background:#000;padding:20px;margin-top:22px;text-align:right}
+.meter__amt{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:clamp(34px,6.6vw,48px);color:#fff;line-height:1;font-variant-numeric:tabular-nums}
+.meter__vat{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--chrome-dim);margin-top:8px}
+.meter__row{display:flex;justify-content:space-between;gap:14px;font-size:13.5px;margin-top:18px;color:var(--chrome-dim)}
+.meter__row .mono{color:var(--chrome)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:var(--rule-dark);margin-top:12px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:26px;background:var(--red);border:0;cursor:grab}
+input[type=range]::-moz-range-thumb{width:14px;height:26px;background:var(--red);border:0;cursor:grab;border-radius:0}
+.meter__leg{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--chrome-faint);margin-top:7px;letter-spacing:.1em}
+.meter__calc{border-top:1px solid var(--rule-dark);margin-top:20px;padding-top:16px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--chrome-dim);line-height:1.9}
+.meter__foot{font-size:13px;color:var(--chrome-faint);margin-top:14px}
+
+.monteur{margin-top:32px;display:grid;gap:clamp(20px,3vw,34px);align-items:start}
+@media(min-width:900px){.monteur{grid-template-columns:1.35fr .65fr}}
+.monteur .remark{margin-top:0}
+.monteur__img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
+
+/* opmerkingen */
+.remark{margin-top:32px;border:1px solid var(--rule);background:var(--paper-2)}
+.remark__b{padding:clamp(20px,3vw,32px)}
+.remark__b p{color:var(--ink-soft);font-size:16.5px}
+.remark__b p + p{margin-top:14px}
+.remark__b strong{color:var(--ink);font-weight:600}
+
+/* acties */
+.deal{background:var(--black);background-image:none;color:var(--chrome);padding:clamp(40px,5vw,64px) 0}
+.deal__in{display:grid;gap:22px;align-items:center}
+@media(min-width:860px){.deal__in{grid-template-columns:1.5fr auto}}
+.deal h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:none;font-size:clamp(24px,3.8vw,42px);line-height:.98;color:#F2F4F5;letter-spacing:-.02em}
+.deal h2 em{font-style:normal;color:var(--red-br)}
+.deal p{color:var(--chrome-dim);margin-top:12px;max-width:54ch;font-size:16.5px}
+
+/* afspraak */
+.book{margin-top:32px;display:grid;gap:clamp(24px,3vw,44px)}
+@media(min-width:980px){.book{grid-template-columns:.82fr 1.18fr}}
+.cal{border:1px solid var(--rule);background:var(--paper-2);padding:8px}
+.hrs{border-top:1px solid var(--rule);margin-top:22px}
+.hrow{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid rgba(12,15,17,.22);font-size:15.5px}
+.hrow span:first-child{color:var(--ink-soft)}
+.hrow span:last-child{font-family:'IBM Plex Mono',monospace;font-weight:500}
+
+/* footer */
+.foot{background:var(--black);background-image:none;color:var(--chrome-dim);border-top:3px solid var(--red);padding:clamp(40px,5vw,64px) 0 34px;font-size:15px}
+.foot__in{display:grid;gap:34px}
+@media(min-width:820px){.foot__in{grid-template-columns:1.3fr .9fr .9fr}}
+.foot__brand{display:flex;align-items:center;gap:12px;font-family:'Anton',sans-serif;font-size:30px;color:var(--chrome);margin-bottom:12px}
+.foot__mark{height:52px;width:auto;flex:none}
+.foot__brand b{color:var(--red-br);font-weight:400}
+.foot a{color:var(--chrome)}
+.foot a:hover{color:var(--red-br)}
+.foot .lbl{color:var(--chrome-dim);display:block;margin-bottom:10px}
+.foot__bar{border-top:1px solid var(--rule-dark);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--chrome-faint);letter-spacing:.04em}
+
+@media(max-width:430px){
+  .nav__mark{display:none}
+  .nav__brand{font-size:20px}
+}
+@media(max-width:780px){
+  .nav__links{display:none}
+  .strip__i{flex:1 1 50%;border-bottom:1px solid var(--rule-dark)}
+}
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--red);color:#fff;padding:12px 18px;font-weight:600}
+.skip:focus{left:12px;top:12px}
+
+/* reviews */
+.revs{margin-top:32px;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+@media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{background:var(--paper-2);padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+.rev__stars{color:var(--ink);font-size:14px;letter-spacing:.22em}
+.rev__q{font-size:16.5px;line-height:1.5}
+.rev__m{margin-top:auto;padding-top:12px;border-top:1px solid rgba(12,15,17,.22);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* prijsopmaak */
+.srow__p em{display:block;font-style:normal;font-size:13px;font-weight:400;color:var(--ink-soft);margin-top:2px}
+
+/* mobiele belbalk */
+.callbar{display:none}
+@media(max-width:780px){
+  .callbar{
+    display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:80;
+    background:var(--black);border-top:1px solid var(--rule-dark);
+  }
+  .callbar a{
+    padding:15px 10px;text-align:center;
+    font-family:'Public Sans',sans-serif;font-weight:700;text-transform:uppercase;
+    font-size:13.5px;letter-spacing:.06em;color:var(--chrome);
+  }
+  .callbar a + a{background:var(--red);color:#fff}
+  body{padding-bottom:54px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#werk">Naar de inhoud</a>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="#top">
+      <img class="nav__mark" src="assets/img/emblemnav.png" alt="" width="83" height="40" aria-hidden="true">
+      <span><b>M</b>-Automotive</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#werk">Werkzaamheden</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#tarieven">Tarieven</a>
+      <a href="#klanten">Klanten</a>
+      <a href="#monteur">Over</a>
+    </nav>
+    <a class="btn btn--red" href="#afspraak">Plan afspraak</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <div>
+      <p class="lbl">Mobiele autoservice · NL, BE &amp; West-Duitsland</p>
+      <h1 class="disp">Jouw oprit is <em>mijn werkplaats</em></h1>
+      <p>Automonteur aan huis. Geen auto wegbrengen, geen wachtkamer. Storing of lampje aan? Vaak kan ik er vandaag of morgen al naar kijken.</p>
+      <div class="hero__cta">
+        <a class="btn btn--red" href="#afspraak">Plan een afspraak</a>
+        <a class="btn btn--wire" href="tel:+31625251151">Bel 06 25 25 11 51</a>
+      </div>
+    </div>
+    <div class="hero__shot">
+      <img src="assets/img/mees.jpg" alt="Mees van M-Automotive aan het werk in een motorruimte" width="750" height="1000" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip__i"><div class="strip__k">Bereikbaar</div><div class="strip__v">07:00 - 20:00</div></div>
+  <div class="strip__i"><div class="strip__k">Manuren</div><div class="strip__v">€ 84,70 inclusief btw</div></div>
+  <div class="strip__i"><div class="strip__k">Standplaats</div><div class="strip__v">Papendrecht</div></div>
+  <div class="strip__i"><div class="strip__k">Werkgebied</div><div class="strip__v">NL · BE · West-DE</div></div>
+</div>
+
+<!-- ===== WERKBON ===== -->
+<main class="bon">
+  <!-- 01 WERKZAAMHEDEN -->
+  <section class="wrap sec" id="werk">
+    <div class="seclbl"><b>01</b><span>Werkzaamheden</span></div>
+    <h2>Wat ik voor je kan doen</h2>
+
+    <div class="lines">
+      <div class="line">
+        <div class="tick"></div><div class="line__n">001</div>
+        <div class="line__t">Klein onderhoud</div>
+        <div class="line__d">Olie, filters, vloeistoffen en de controlepunten.</div>
+      </div>
+      <div class="line">
+        <div class="tick"></div><div class="line__n">002</div>
+        <div class="line__t">Groot onderhoud</div>
+        <div class="line__d">Volledige beurt volgens fabrieksinterval.</div>
+      </div>
+      <div class="line">
+        <div class="tick"></div><div class="line__n">003</div>
+        <div class="line__t">Reparaties</div>
+        <div class="line__d">Remmen, ophanging, distributie, elektra.</div>
+      </div>
+      <div class="line">
+        <div class="tick"></div><div class="line__n">004</div>
+        <div class="line__t">Pre-APK controle</div>
+        <div class="line__d">Keuringspunten vooraf nalopen.</div>
+      </div>
+      <div class="line">
+        <div class="tick"></div><div class="line__n">005</div>
+        <div class="line__t">Schadeherstel</div>
+        <div class="line__d">Kleinere schades herstellen of vervangen.</div>
+      </div>
+      <div class="line">
+        <div class="tick"></div><div class="line__n">006</div>
+        <div class="line__t">Accessoires inbouwen</div>
+        <div class="line__d">CarPlay, dashcam, binnenkort sfeerverlichting.</div>
+      </div>
+      <div class="line">
+        <div class="tick"></div><div class="line__n">007</div>
+        <div class="line__t">Advies</div>
+        <div class="line__d">Meedenken over aankoop of dure reparatie.</div>
+      </div>
+    </div>
+
+    <div class="diag">
+      <img class="diag__img" src="assets/img/motorkap.jpg" alt="Motorkap open tijdens een diagnose op locatie" width="1000" height="625" loading="lazy">
+      <div>
+        <h3>Lampje aan? <b>Vanaf € 78,65 weet je wat het is.</b></h3>
+        <p>Ik lees de auto uit, meet na en stel de oorzaak vast. Je krijgt de uitkomst in normale taal, met een eerlijk advies: repareren, in de gaten houden, of niks doen. <b>Vaak al vandaag of morgen.</b></p>
+        <a class="btn btn--red" href="#afspraak" style="margin-top:18px">Plan een diagnose</a>
+      </div>
+    </div>
+
+    <div class="stampwrap">
+      <div class="stamp">Geen APK-keuringen<small>Wel de pre-APK controle</small></div>
+    </div>
+  </section>
+
+  <!-- 02 WERKWIJZE -->
+  <section class="wrap sec sec--rule" id="werkwijze">
+    <div class="seclbl"><b>02</b><span>Werkwijze</span></div>
+    <h2>Van melding tot rijklaar</h2>
+
+    <div class="flow">
+      <div class="frow">
+        <div class="frow__n">01</div>
+        <h3>Je plant een moment</h3>
+        <p>Kies een tijdslot of bel even. Beschrijf wat er speelt: wanneer, hoe vaak, welk geluid.</p>
+      </div>
+      <div class="frow">
+        <div class="frow__n">02</div>
+        <h3>Ik kom naar je toe</h3>
+        <p>Met gereedschap, apparatuur en onderdelen. Jij hoeft nergens heen.</p>
+      </div>
+      <div class="frow">
+        <div class="frow__n">03</div>
+        <h3>Je weet wat je betaalt</h3>
+        <p>Vooraf duidelijk over uren en materiaal. Komt er iets extra's bij, dan beslis jij.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 SPECIFICATIE -->
+  <section class="wrap sec sec--rule" id="tarieven">
+    <div class="seclbl"><b>03</b><span>Tarieven</span></div>
+    <h2>Geen verrassingen op de rekening</h2>
+    <p class="intro">Prijzen inclusief btw. Materialen tegen inkoopprijs, daar zit geen marge op.</p>
+
+    <div class="spec">
+      <div>
+        <div class="speclist">
+          <div class="srow">
+            <div class="srow__l">Manuren<span class="srow__s">Per uur, ook voor extra werk op locatie</span></div>
+            <div class="srow__dots"></div>
+            <div class="srow__p">€ 84,70<em>€ 70,00 excl. btw</em></div>
+          </div>
+          <div class="srow">
+            <div class="srow__l">Diagnose<span class="srow__s">Oorzaak vaststellen</span></div>
+            <div class="srow__dots"></div>
+            <div class="srow__p">€ 78,65<em>€ 65,00 excl. btw</em></div>
+          </div>
+          <div class="srow">
+            <div class="srow__l">Materialen<span class="srow__s">Onderdelen en vloeistoffen</span></div>
+            <div class="srow__dots"></div>
+            <div class="srow__p">inkoop</div>
+          </div>
+          <div class="srow">
+            <div class="srow__l">Voorrijden<span class="srow__s">Tot 25 km, daarna € 0,77 per km</span></div>
+            <div class="srow__dots"></div>
+            <div class="srow__p">€ 30,25<em>€ 25,00 excl. btw</em></div>
+          </div>
+        </div>
+
+        <div class="margin-note">
+          <p><b>Diagnose aanvragen?</b> Omschrijf zo precies mogelijk wat je merkt. Extra dingen laten uitzoeken op locatie? Dan geldt € 84,70 per extra uur.</p>
+        </div>
+      </div>
+
+      <div class="meter">
+        <div class="meter__lbl">Voorrijkosten</div>
+        <h3>Reken het zelf uit</h3>
+        <p class="meter__sub">Afstand vanaf Papendrecht. Schuif en zie wat het voorrijden kost.</p>
+
+        <div class="meter__out">
+          <div class="meter__amt" id="mAmt">€ 30,25</div>
+          <div class="meter__vat" id="mVat">€ 25,00 excl. btw</div>
+        </div>
+
+        <div class="meter__row"><span>Afstand enkele reis</span><span class="mono" id="mKm">25 km</span></div>
+        <input type="range" id="mRange" min="0" max="200" step="5" value="25" aria-label="Afstand in kilometers" aria-describedby="mAmt">
+        <div class="meter__leg"><span>0 KM</span><span>100 KM</span><span>200 KM</span></div>
+
+        <div class="meter__calc" id="mCalc"></div>
+        <p class="meter__foot">Indicatie. Twijfel over het gebied? App even je postcode.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 OPMERKINGEN MONTEUR -->
+  <section class="wrap sec sec--rule" id="monteur">
+    <div class="seclbl"><b>04</b><span>Over Mees</span></div>
+    <h2>Begonnen als hobby, uitgegroeid tot vak</h2>
+
+    <div class="monteur">
+    <div class="remark">
+      <div class="remark__b">
+        <p>De liefde voor auto's is er altijd geweest, en daardoor blijf ik leren: nieuwe systemen, nieuwe merken, nieuwe technieken. Mobiel werken was een bewuste keuze: niemand heeft zin om z'n auto weg te brengen en te wachten. <strong>Jij doet je ding, ik maak je auto ondertussen weer rijveilig.</strong> Alle merken welkom, voorkeur voor VAG.</p>
+        <p><strong>Kan ik iets niet, of heb ik het gereedschap er niet voor? Dan zeg ik dat gewoon.</strong> Is een reparatie financieel niet slim, dan hoor je dat ook. Wil je het daarna alsnog? Dan doen we het.</p>
+      </div>
+    </div>
+
+      <img class="monteur__img" src="assets/img/remschijf.jpg" alt="Remschijf en naaf tijdens een reparatie op locatie" width="750" height="1000" loading="lazy">
+    </div>
+  </section>
+
+<!-- ACTIES -->
+<section class="deal">
+  <div class="wrap deal__in">
+    <div>
+      <h2>Goede service hoeft niet <em>duur</em> te zijn</h2>
+      <p>Regelmatig lopen er acties: korting op de kleine beurt of scherpe prijzen op het inbouwen van CarPlay of een dashcam. Vraag ernaar bij het plannen van je afspraak.</p>
+    </div>
+    <a class="btn btn--red" href="#afspraak">Plan een afspraak</a>
+  </div>
+</section>
+
+<!-- 05 KLANTEN -->
+<section class="wrap sec sec--rule" id="klanten">
+  <div class="seclbl"><b>05</b><span>Klanten</span></div>
+  <h2>Wat klanten zeggen</h2>
+
+  <div class="revs">
+    <div class="rev">
+      <div class="rev__stars">★★★★★</div>
+      <p class="rev__q">Mees heeft onlangs de remblokken en -schijven van mijn auto vervangen. Hij heeft een hele goede service en resultaten geleverd voor een nette prijs. Ook de service voor de deur is heel handig.</p>
+      <div class="rev__m">Max</div>
+    </div>
+    <div class="rev">
+      <div class="rev__stars">★★★★★</div>
+      <p class="rev__q">Snel, betrouwbaar, geeft een eerlijke mening. Je hoeft geen hypotheek af te sluiten om je remblokken te vervangen bij hem. Goede monteur, een echte aanrader.</p>
+      <div class="rev__m">Sjors</div>
+    </div>
+    <div class="rev">
+      <div class="rev__stars">★★★★★</div>
+      <p class="rev__q">Zeer geslaagde vervanging van mijn achterportier, wat met allerlei bedradingen ivm speakers, sfeerverlichting, sensoren etc nogal wat ingewikkelder was dan een standaard portier. Heel netjes afgehandeld, top!</p>
+      <div class="rev__m">Tim</div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 AFSPRAAK -->
+<section class="wrap sec" id="afspraak">
+  <div class="seclbl"><b>06</b><span>Afspraak</span></div>
+  <h2>Kies je moment</h2>
+  <p class="intro">Pak een tijdslot dat jou uitkomt. Je krijgt direct een bevestiging.</p>
+
+  <div class="book">
+    <div>
+      <div class="hrs">
+        <div class="hrow"><span>Maandag t/m zondag</span><span>07:00 - 20:00</span></div>
+        <div class="hrow"><span>Buiten deze tijden</span><span>in overleg</span></div>
+        <div class="hrow"><span>Telefonisch</span><span>07:00 - 20:00</span></div>
+      </div>
+      <div class="margin-note">
+        <p><b>Houd bij de hand:</b> je kenteken, het adres waar de auto staat en een korte omschrijving van de klacht.</p>
+      </div>
+      <div class="margin-note">
+        <p>Buiten werktijd staat de telefoon uit. Spreek de voicemail in, dan bel ik terug.</p>
+      </div>
+      <a class="btn btn--ink" href="tel:+31625251151" style="margin-top:8px">Liever even bellen</a>
+    </div>
+
+    <div class="cal" id="calendly">
+      <div class="calendly-inline-widget"
+           data-url="https://calendly.com/mvs-automotive?hide_gdpr_banner=1&amp;background_color=e9ebec&amp;text_color=0c0f11&amp;primary_color=b5121b"
+           style="min-width:320px;width:100%;height:700px;"></div>
+      <noscript>
+        <p>Zet JavaScript aan om de agenda te zien, of bel <a href="tel:+31625251151">06 25 25 11 51</a>.</p>
+      </noscript>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <div class="foot__brand">
+        <img class="foot__mark" src="assets/img/emblemfoot.png" alt="" width="108" height="52" aria-hidden="true">
+        <span><b>M</b>-Automotive</span>
+      </div>
+      <p>Automonteur aan huis. Onderhoud, reparatie en diagnose op jouw locatie.</p>
+    </div>
+    <div>
+      <span class="lbl">Contact</span>
+      <p><a href="tel:+31625251151">06 25 25 11 51</a></p>
+      <p><a href="mailto:mvs.automotive@hotmail.com">mvs.automotive@hotmail.com</a></p>
+      <p style="margin-top:10px;color:var(--chrome)">Standplaats Papendrecht</p>
+      <p>Werkgebied: Nederland, België &amp; West-Duitsland</p>
+      <p style="margin-top:10px"><a href="privacy.html">Privacyverklaring</a></p>
+    </div>
+    <div>
+      <span class="lbl">Volgen</span>
+      <p><a href="https://www.instagram.com/mvsautomotivenl/" rel="me noopener">Instagram</a></p>
+      <p><a href="https://www.tiktok.com/@mautomotive.eu" rel="me noopener">TikTok</a></p>
+    </div>
+  </div>
+  <div class="wrap foot__bar">
+    <span>© <span id="yr">2026</span> M-Automotive · KVK 42010936 · Btw-id NL005432161B79</span>
+    <span>Prijzen incl. btw · Geen APK-keuringen</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+31625251151">Bellen</a>
+  <a href="#afspraak">Afspraak</a>
+</div>
+
+<script>
+(function(){
+  var START=25, FREE=25, PER=0.64, VAT=1.21;
+  var r=document.getElementById('mRange'),
+      amt=document.getElementById('mAmt'),
+      vat=document.getElementById('mVat'),
+      km=document.getElementById('mKm'),
+      calc=document.getElementById('mCalc');
+
+  function euro(n){return '€ '+n.toFixed(2).replace('.',',');}
+
+  function update(){
+    var d=parseInt(r.value,10);
+    var extra=Math.max(0,d-FREE);
+    var total=START+extra*PER;
+    amt.textContent=euro(total*VAT);
+    vat.textContent=euro(total)+' excl. btw';
+    km.textContent=d+' km';
+    calc.replaceChildren();
+    var l1=document.createElement('div');
+    l1.textContent='Starttarief eerste 25 km  ·  '+euro(START*VAT);
+    var l2=document.createElement('div');
+    l2.textContent = extra>0
+      ? extra+' km × € 0,77  ·  '+euro(extra*PER*VAT)
+      : 'Geen extra kilometers';
+    calc.append(l1,l2);
+  }
+  r.addEventListener('input',update);
+  update();
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoRepair",
+  "name":"M-Automotive",
+  "description":"Mobiele autoservice. Onderhoud, reparatie en diagnose op locatie, vanuit Papendrecht in Nederland, België en West-Duitsland.",
+  "url":"https://www.m-automotive.eu/",
+  "telephone":"+31625251151",
+  "email":"mvs.automotive@hotmail.com",
+  "sameAs":["https://www.instagram.com/mvsautomotivenl/","https://www.tiktok.com/@mautomotive.eu"],
+  "priceRange":"€€",
+  "address":{"@type":"PostalAddress","addressLocality":"Papendrecht","addressRegion":"Zuid-Holland","addressCountry":"NL"},
+  "areaServed":[
+    {"@type":"Country","name":"Nederland"},
+    {"@type":"Country","name":"België"},
+    {"@type":"Country","name":"Duitsland"}
+  ],
+  "vatID":"NL005432161B79",
+  "identifier":[
+    {"@type":"PropertyValue","name":"KVK","value":"42010936"},
+    {"@type":"PropertyValue","name":"Btw-id","value":"NL005432161B79"}
+  ],
+  "openingHoursSpecification":[{
+    "@type":"OpeningHoursSpecification",
+    "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens":"07:00","closes":"20:00"
+  }],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Klein onderhoud"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Groot onderhoud"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Reparaties"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Diagnose"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Pre-APK controle"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Schadeherstel"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Inbouwen accessoires"}}
+  ]
+}
+</script>
+</body>
+</html>
