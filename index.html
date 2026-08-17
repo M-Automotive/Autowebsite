@@ -17,56 +17,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%23010101'/%3E%3Ctext x='90' y='128' font-family='Arial Black,Arial' font-size='110' font-weight='900' fill='%23E8232B' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23010101'/%3E%3Ctext x='16' y='23' font-family='Arial Black,Arial' font-size='20' font-weight='900' fill='%23E8232B' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "AutoRepair",
-  "@id": "https://www.m-automotive.eu/#bedrijf",
-  "name": "M-Automotive",
-  "description": "Automonteur aan huis. Onderhoud, reparatie en diagnose op locatie vanuit Papendrecht.",
-  "url": "https://www.m-automotive.eu/",
-  "telephone": "+31625251151",
-  "email": "mvs.automotive@hotmail.com",
-  "image": "https://www.m-automotive.eu/motorkap.jpg",
-  "priceRange": "€€",
-  "vatID": "NL005432161B79",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Papendrecht",
-    "addressRegion": "Zuid-Holland",
-    "addressCountry": "NL"
-  },
-  "areaServed": [
-    { "@type": "Country", "name": "Nederland" },
-    { "@type": "Country", "name": "België" },
-    { "@type": "AdministrativeArea", "name": "West-Duitsland" }
-  ],
-  "openingHoursSpecification": [{
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-    "opens": "07:00",
-    "closes": "20:00"
-  }],
-  "sameAs": [
-    "https://www.instagram.com/mvsautomotivenl/",
-    "https://www.tiktok.com/@mautomotive.eu",
-    "https://maps.app.goo.gl/rKG4F11Zzpz57EEe7"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Werkzaamheden",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Klein onderhoud" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Groot onderhoud" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reparaties" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-APK controle" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Schadeherstel" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Accessoires inbouwen" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnose", "offers": { "@type": "Offer", "price": "78.65", "priceCurrency": "EUR" } } }
-    ]
-  }
-}
-</script>
 <link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="publicsans400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -129,6 +79,16 @@ a{color:inherit;text-decoration:none}
 .nav__links a:hover{color:var(--chrome)}
 .nav .btn{margin-left:auto}
 .nav__links + .btn{margin-left:0}
+.lang{display:flex;flex:none;border:1px solid var(--rule-dark);background:transparent}
+.lang__b{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.08em;
+  padding:6px 9px;background:transparent;color:var(--chrome-dim);
+  border:0;cursor:pointer;line-height:1;transition:color .15s,background .15s;
+}
+.lang__b:hover{color:var(--chrome)}
+.lang__b.is-on{background:var(--red);color:#fff}
+@media(max-width:780px){.lang{margin-left:auto}}
+@media(max-width:400px){.lang__b{padding:6px 7px;font-size:11px}}
 
 .btn{
   display:inline-flex;align-items:center;gap:9px;
@@ -289,6 +249,8 @@ input[type=range]::-moz-range-thumb{width:14px;height:26px;background:var(--red)
 @media(max-width:430px){
   .nav__mark{display:none}
   .nav__brand{font-size:20px}
+  .nav__in{gap:10px}
+  .nav .btn{padding:10px 12px;font-size:12px}
 }
 @media(max-width:780px){
   .nav__links{display:none}
@@ -344,6 +306,10 @@ input[type=range]::-moz-range-thumb{width:14px;height:26px;background:var(--red)
       <a href="#klanten">Klanten</a>
       <a href="#monteur">Over</a>
     </nav>
+    <div class="lang" role="group" aria-label="Taal / Language">
+      <button type="button" class="lang__b is-on" data-lang="nl" aria-pressed="true">NL</button>
+      <button type="button" class="lang__b" data-lang="en" aria-pressed="false">EN</button>
+    </div>
     <a class="btn btn--red" href="#afspraak">Plan afspraak</a>
   </div>
 </header>
@@ -635,33 +601,216 @@ input[type=range]::-moz-range-thumb{width:14px;height:26px;background:var(--red)
 
 <script>
 (function(){
+  /* ---- vertaalwoordenboek: Nederlands -> Engels ---- */
+  var DICT = {
+  "Naar de inhoud": "Skip to content",
+  "Werkzaamheden": "Services",
+  "Werkwijze": "How it works",
+  "Tarieven": "Rates",
+  "Klanten": "Customers",
+  "Over": "About",
+  "Plan afspraak": "Book now",
+  "Mobiele autoservice · NL, BE & West-Duitsland": "Mobile car service · NL, BE & western Germany",
+  "Jouw oprit is": "Your driveway is",
+  "mijn werkplaats": "my workshop",
+  "Automonteur aan huis. Geen auto wegbrengen, geen wachtkamer. Storing of lampje aan? Vaak kan ik er vandaag of morgen al naar kijken.": "A car mechanic who comes to you. No dropping the car off, no waiting room. A fault or a warning light? I can often take a look today or tomorrow.",
+  "Plan een afspraak": "Book an appointment",
+  "Bel 06 25 25 11 51": "Call 06 25 25 11 51",
+  "Bereikbaar": "Available",
+  "Manuren": "Labour",
+  "€ 84,70 inclusief btw": "€ 84,70 including VAT",
+  "Standplaats": "Based in",
+  "Werkgebied": "Service area",
+  "Wat ik voor je kan doen": "What I can do for you",
+  "Klein onderhoud": "Minor service",
+  "Olie, filters, vloeistoffen en de controlepunten.": "Oil, filters, fluids and the standard check points.",
+  "Groot onderhoud": "Major service",
+  "Volledige beurt volgens fabrieksinterval.": "A full service at the manufacturer's interval.",
+  "Reparaties": "Repairs",
+  "Remmen, ophanging, distributie, elektra.": "Brakes, suspension, timing belt, electrics.",
+  "Pre-APK controle": "Pre-APK check",
+  "Keuringspunten vooraf nalopen.": "Going through the inspection points beforehand.",
+  "Schadeherstel": "Damage repair",
+  "Kleinere schades herstellen of vervangen.": "Repairing or replacing smaller damage.",
+  "Accessoires inbouwen": "Fitting accessories",
+  "CarPlay, dashcam, binnenkort sfeerverlichting.": "CarPlay, dashcam, ambient lighting soon.",
+  "Advies": "Advice",
+  "Meedenken over aankoop of dure reparatie.": "Thinking along on a purchase or an expensive repair.",
+  "Lampje aan?": "Warning light on?",
+  "Vanaf € 78,65 weet je wat het is.": "From € 78,65 you know what it is.",
+  "Ik lees de auto uit, meet na en stel de oorzaak vast. Je krijgt de uitkomst in normale taal, met een eerlijk advies: repareren, in de gaten houden, of niks doen.": "I read out the car, take my own measurements and pinpoint the cause. You get the outcome in plain language, with honest advice: repair it, keep an eye on it, or leave it alone.",
+  "Vaak al vandaag of morgen.": "Often as soon as today or tomorrow.",
+  "Plan een diagnose": "Book a diagnosis",
+  "Geen APK-keuringen": "No APK inspections",
+  "Wel de pre-APK controle": "But I do the pre-APK check",
+  "Van melding tot rijklaar": "From your call to back on the road",
+  "Je plant een moment": "You pick a moment",
+  "Kies een tijdslot of bel even. Beschrijf wat er speelt: wanneer, hoe vaak, welk geluid.": "Choose a time slot or just call. Describe what is going on: when, how often, what sound.",
+  "Ik kom naar je toe": "I come to you",
+  "Met gereedschap, apparatuur en onderdelen. Jij hoeft nergens heen.": "With tools, equipment and parts. You do not have to go anywhere.",
+  "Je weet wat je betaalt": "You know what you are paying",
+  "Vooraf duidelijk over uren en materiaal. Komt er iets extra's bij, dan beslis jij.": "Clear about hours and materials up front. If anything extra comes up, you decide.",
+  "Geen verrassingen op de rekening": "No surprises on the bill",
+  "Prijzen inclusief btw. Materialen tegen inkoopprijs, daar zit geen marge op.": "Prices include VAT. Materials at cost price, with no margin on top.",
+  "Per uur, ook voor extra werk op locatie": "Per hour, including extra work on site",
+  "€ 70,00 excl. btw": "€ 70,00 excl. VAT",
+  "Diagnose": "Diagnosis",
+  "Oorzaak vaststellen": "Pinpointing the cause",
+  "€ 65,00 excl. btw": "€ 65,00 excl. VAT",
+  "Materialen": "Materials",
+  "Onderdelen en vloeistoffen": "Parts and fluids",
+  "inkoop": "at cost",
+  "Voorrijden": "Call-out",
+  "Tot 25 km, daarna € 0,77 per km": "Up to 25 km, then € 0,77 per km",
+  "€ 25,00 excl. btw": "€ 25,00 excl. VAT",
+  "Diagnose aanvragen?": "Booking a diagnosis?",
+  "Omschrijf zo precies mogelijk wat je merkt. Extra dingen laten uitzoeken op locatie? Dan geldt € 84,70 per extra uur.": "Describe as precisely as you can what you notice. Want extra things looked into on site? That is € 84,70 per additional hour.",
+  "Voorrijkosten": "Call-out charge",
+  "Reken het zelf uit": "Work it out yourself",
+  "Afstand vanaf Papendrecht. Schuif en zie wat het voorrijden kost.": "Distance from Papendrecht. Slide to see what the call-out costs.",
+  "Afstand enkele reis": "One-way distance",
+  "Indicatie. Twijfel over het gebied? App even je postcode.": "An indication. Not sure about the area? Just message me your postcode.",
+  "Over Mees": "About Mees",
+  "Begonnen als hobby, uitgegroeid tot vak": "Started as a hobby, grew into a trade",
+  "De liefde voor auto's is er altijd geweest, en daardoor blijf ik leren: nieuwe systemen, nieuwe merken, nieuwe technieken. Mobiel werken was een bewuste keuze: niemand heeft zin om z'n auto weg te brengen en te wachten.": "The love for cars has always been there, and it keeps me learning: new systems, new makes, new techniques. Working mobile was a deliberate choice: nobody enjoys dropping their car off and waiting around.",
+  "Jij doet je ding, ik maak je auto ondertussen weer rijveilig.": "You get on with your day while I make your car road-safe again.",
+  "Alle merken welkom, voorkeur voor VAG.": "All makes welcome, VAG preferred.",
+  "Kan ik iets niet, of heb ik het gereedschap er niet voor? Dan zeg ik dat gewoon.": "If I cannot do something, or do not have the tools for it, I will simply say so.",
+  "Is een reparatie financieel niet slim, dan hoor je dat ook. Wil je het daarna alsnog? Dan doen we het.": "If a repair does not make financial sense, you will hear that too. Still want it done? Then we will do it.",
+  "Goede service hoeft niet": "Good service does not have to be",
+  "duur": "expensive",
+  "te zijn": "",
+  "Regelmatig lopen er acties: korting op de kleine beurt of scherpe prijzen op het inbouwen van CarPlay of een dashcam. Vraag ernaar bij het plannen van je afspraak.": "There are regular offers: a discount on the minor service, or sharp prices on fitting CarPlay or a dashcam. Just ask when you book.",
+  "Wat klanten zeggen": "What customers say",
+  "Lees alle reviews op Google": "Read all reviews on Google",
+  "Afspraak": "Appointment",
+  "Kies je moment": "Pick your moment",
+  "Pak een tijdslot dat jou uitkomt. Je krijgt direct een bevestiging.": "Grab a time slot that suits you. You get a confirmation straight away.",
+  "Maandag t/m zondag": "Monday to Sunday",
+  "Buiten deze tijden": "Outside these hours",
+  "in overleg": "by arrangement",
+  "Telefonisch": "By phone",
+  "Houd bij de hand:": "Have ready:",
+  "je kenteken, het adres waar de auto staat en een korte omschrijving van de klacht.": "your registration number, the address where the car is and a short description of the problem.",
+  "Buiten werktijd staat de telefoon uit. Spreek de voicemail in, dan bel ik terug.": "Outside working hours the phone is off. Leave a voicemail and I will call you back.",
+  "Liever even bellen": "Rather just call",
+  "Zet JavaScript aan om de agenda te zien, of bel": "Turn on JavaScript to see the calendar, or call",
+  "Automonteur aan huis. Onderhoud, reparatie en diagnose op jouw locatie.": "A car mechanic who comes to you. Servicing, repairs and diagnostics at your location.",
+  "Standplaats Papendrecht": "Based in Papendrecht",
+  "Werkgebied: Nederland, België & West-Duitsland": "Service area: the Netherlands, Belgium & western Germany",
+  "Privacyverklaring": "Privacy statement",
+  "Volgen": "Follow",
+  "M-Automotive · KVK 42010936 · Btw-id NL005432161B79": "M-Automotive · Chamber of Commerce 42010936 · VAT ID NL005432161B79",
+  "Prijzen incl. btw · Geen APK-keuringen": "Prices incl. VAT · No APK inspections",
+  "Bellen": "Call",
+  "Mees van M-Automotive aan het werk in een motorruimte": "Mees of M-Automotive at work in an engine bay",
+  "Motorkap open tijdens een diagnose op locatie": "A bonnet open during an on-site diagnosis",
+  "Remschijf en naaf tijdens een reparatie op locatie": "A brake disc and hub during an on-site repair",
+  "Afstand in kilometers": "Distance in kilometres"
+};
+
+  var TITLE = {
+    nl: document.title,
+    en: "Car mechanic who comes to you in Papendrecht | M-Automotive"
+  };
+  var METER = {
+    nl: {base:'Starttarief eerste 25 km  \u00b7  ', per:' km \u00d7 \u20ac 0,77  \u00b7  ',
+         none:'Geen extra kilometers', vat:' excl. btw'},
+    en: {base:'Base rate first 25 km  \u00b7  ', per:' km \u00d7 \u20ac 0,77  \u00b7  ',
+         none:'No extra kilometres', vat:' excl. VAT'}
+  };
+
+  /* ---- tekstknopen verzamelen, uitgezonderd wat JS zelf beheert ---- */
+  var SKIP = 'SCRIPT STYLE NOSCRIPT'.split(' ');
+  var nodes = [];
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function(n){
+      if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var p = n.parentNode;
+      while (p && p !== document.body) {
+        if (SKIP.indexOf(p.nodeName) > -1) return NodeFilter.FILTER_REJECT;
+        if (p.classList && (p.classList.contains('lang') || p.classList.contains('cal')))
+          return NodeFilter.FILTER_REJECT;
+        if (p.id === 'mAmt' || p.id === 'mVat' || p.id === 'mKm' || p.id === 'mCalc')
+          return NodeFilter.FILTER_REJECT;
+        p = p.parentNode;
+      }
+      return DICT.hasOwnProperty(n.nodeValue.trim())
+        ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    }
+  });
+  var t;
+  while ((t = walker.nextNode())) {
+    var raw = t.nodeValue, trimmed = raw.trim();
+    nodes.push({
+      node: t,
+      nl: raw,
+      en: raw.slice(0, raw.indexOf(trimmed)) + DICT[trimmed]
+          + raw.slice(raw.indexOf(trimmed) + trimmed.length)
+    });
+  }
+
+  /* ---- attributen (alt-teksten en het schuifje) ---- */
+  var attrs = [];
+  ['alt','aria-label'].forEach(function(name){
+    Array.prototype.forEach.call(document.querySelectorAll('['+name+']'), function(el){
+      var v = el.getAttribute(name);
+      if (v && DICT.hasOwnProperty(v.trim()))
+        attrs.push({el:el, name:name, nl:v, en:DICT[v.trim()]});
+    });
+  });
+
+  /* ---- voorrijkosten-schuifje ---- */
   var START=25, FREE=25, PER=0.64, VAT=1.21;
   var r=document.getElementById('mRange'),
       amt=document.getElementById('mAmt'),
       vat=document.getElementById('mVat'),
       km=document.getElementById('mKm'),
       calc=document.getElementById('mCalc');
+  var lang='nl';
 
-  function euro(n){return '€ '+n.toFixed(2).replace('.',',');}
+  function euro(n){return '\u20ac '+n.toFixed(2).replace('.',',');}
 
   function update(){
+    var s=METER[lang];
     var d=parseInt(r.value,10);
     var extra=Math.max(0,d-FREE);
     var total=START+extra*PER;
     amt.textContent=euro(total*VAT);
-    vat.textContent=euro(total)+' excl. btw';
+    vat.textContent=euro(total)+s.vat;
     km.textContent=d+' km';
     calc.replaceChildren();
     var l1=document.createElement('div');
-    l1.textContent='Starttarief eerste 25 km  ·  '+euro(START*VAT);
+    l1.textContent=s.base+euro(START*VAT);
     var l2=document.createElement('div');
-    l2.textContent = extra>0
-      ? extra+' km × € 0,77  ·  '+euro(extra*PER*VAT)
-      : 'Geen extra kilometers';
+    l2.textContent = extra>0 ? extra+s.per+euro(extra*PER*VAT) : s.none;
     calc.append(l1,l2);
   }
   r.addEventListener('input',update);
-  update();
+
+  /* ---- omschakelen ---- */
+  function setLang(next){
+    lang = (next === 'en') ? 'en' : 'nl';
+    nodes.forEach(function(o){ o.node.nodeValue = o[lang]; });
+    attrs.forEach(function(o){ o.el.setAttribute(o.name, o[lang]); });
+    document.documentElement.lang = lang;
+    document.title = TITLE[lang];
+    Array.prototype.forEach.call(document.querySelectorAll('.lang__b'), function(b){
+      var on = b.dataset.lang === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('ma-lang', lang); } catch(e){}
+    update();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.lang__b'), function(b){
+    b.addEventListener('click', function(){ setLang(b.dataset.lang); });
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem('ma-lang'); } catch(e){}
+  setLang(saved === 'en' ? 'en' : 'nl');
 
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
@@ -676,7 +825,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:26px;background:var(--red)
   "url":"https://www.m-automotive.eu/",
   "telephone":"+31625251151",
   "email":"mvs.automotive@hotmail.com",
-  "sameAs":["https://www.instagram.com/mvsautomotivenl/","https://www.tiktok.com/@mautomotive.eu"],
+  "sameAs":["https://www.instagram.com/mvsautomotivenl/","https://www.tiktok.com/@mautomotive.eu","https://maps.app.goo.gl/rKG4F11Zzpz57EEe7"],
   "priceRange":"€€",
   "address":{"@type":"PostalAddress","addressLocality":"Papendrecht","addressRegion":"Zuid-Holland","addressCountry":"NL"},
   "areaServed":[
