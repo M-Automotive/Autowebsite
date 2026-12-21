@@ -246,7 +246,39 @@ details p{padding:0 0 22px;color:var(--muted)}
 .cal{background:var(--cream);border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4);min-height:680px}
 .cal noscript p{padding:28px;color:var(--ink)}
 
-@media(max-width:899px){.about img{aspect-ratio:16/10}.film{aspect-ratio:4/3}.film img{object-position:50% 20%}}
+@media(max-width:899px){.about img{aspect-ratio:16/10}}
+
+/* hero als filmposter op desktop */
+.hero-trust{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font-size:15px;color:var(--cream-dim);text-decoration:none}
+.hero-trust:hover{color:var(--cream)}
+.hero-trust .st{color:#F2B33D;letter-spacing:.12em}
+header{position:relative;z-index:3}
+@media(min-width:940px){
+  .hero{background:none}
+  .hero-grid{display:block}
+  .hero-grid>div:first-child{position:relative;z-index:2;max-width:600px}
+  .hero .lead{max-width:30em}
+  .film{position:absolute;top:0;right:0;bottom:0;width:58%;max-width:none;aspect-ratio:auto;border-radius:0;box-shadow:none;margin:0;z-index:0;background:var(--night)}
+  .film img{object-position:50% 22%}
+  .film::before{background:
+    linear-gradient(90deg,var(--night) 0%,rgba(15,14,13,.82) 18%,rgba(15,14,13,.25) 45%,rgba(15,14,13,0) 70%),
+    linear-gradient(0deg,var(--night) 0%,rgba(15,14,13,.6) 22%,rgba(15,14,13,0) 50%),
+    linear-gradient(180deg,rgba(15,14,13,.75) 0%,rgba(15,14,13,0) 22%),
+    radial-gradient(60% 50% at 70% 40%,rgba(210,25,31,.12),transparent 70%)}
+  .film figcaption{left:auto;right:40px;bottom:auto;top:62%;text-align:right}
+  .nums{position:relative;z-index:2}
+  .hero{padding:110px 0 56px}
+}
+@media(min-width:1600px){.film{width:52%}}
+@media(max-width:939px){
+  .hero-grid{display:block}
+  .hero-grid>div:first-child{position:relative;z-index:2}
+  .hero{background:none;padding-top:150px}
+  .film{position:absolute;top:0;left:0;right:0;height:640px;max-width:none;aspect-ratio:auto;border-radius:0;box-shadow:none;margin:0;z-index:0;background:var(--night)}
+  .film img{object-position:60% 18%}
+  .film::before{background:linear-gradient(180deg,rgba(15,14,13,.55) 0%,rgba(15,14,13,.7) 40%,rgba(15,14,13,.88) 75%,var(--night) 100%)}
+  .film figcaption{display:none}
+}
 
 /* footer */
 footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
@@ -301,6 +333,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
             <a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a>
             <a class="tel" href="tel:+31625251151" data-en="or call 06 25 25 11 51">of bel 06 25 25 11 51</a>
           </div>
+          <a class="hero-trust" href="#reviews"><span class="st" aria-hidden="true">★★★★★</span> <span data-en="4,9 on Google from 17 reviews">4,9 op Google uit 17 reviews</span></a>
         </div>
         <figure class="film">
           <img src="mees.jpg" alt="Mees van M-Automotive aan het werk in een motorruimte" data-en-alt="Mees of M-Automotive at work in an engine bay" width="750" height="1000" fetchpriority="high">
@@ -309,9 +342,10 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
       </div>
 
       <div class="nums">
-        <div><b>4,9<span class="stars" aria-hidden="true">★★★★★</span></b><span data-en="on Google, 17 reviews">op Google, 17 reviews</span></div>
+        
         <div><b>€&nbsp;84,70</b><span data-en="per hour, incl. VAT">per uur, incl. btw</span></div>
         <div><b data-en="7 days">7 dagen</b><span data-en="a week, 07:00 to 20:00">per week, 07:00 tot 20:00</span></div>
+        <div><b data-en="3 countries">3 landen</b><span data-en="NL, BE and western Germany">NL, BE en West-Duitsland</span></div>
       </div>
     </div>
   </section>
@@ -355,11 +389,11 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <h2 data-en="The garage costs you half a day.">De garage kost je een halve dag.</h2>
         <p data-en="Taking time off, dropping the car off, arranging a lift back. And then hoping the bill isn't too bad.">Vrij nemen, de auto wegbrengen, iemand regelen die je ophaalt. En dan maar hopen dat de rekening meevalt.</p>
         <div class="compare">
-          <div class="bar dealer" style="--w:100%"><span data-en="Dealer">Dealer</span><span data-en="over €&nbsp;100 per hour">meer dan €&nbsp;100 per uur</span><i></i></div>
-          <div class="bar" style="--w:85%"><span data-en="Average garage">Gemiddelde garage</span><span>€&nbsp;85 <span data-en="per hour">per uur</span></span><i></i></div>
-          <div class="bar me" style="--w:70%"><span>M-Automotive</span><span>€&nbsp;70 <span data-en="per hour">per uur</span></span><i></i></div>
+          <div class="bar dealer" style="--w:100%"><span data-en="Dealer">Dealer</span><span data-en="over €&nbsp;121 per hour">meer dan €&nbsp;121 per uur</span><i></i></div>
+          <div class="bar" style="--w:85%"><span data-en="Average garage">Gemiddelde garage</span><span>€&nbsp;103 <span data-en="per hour">per uur</span></span><i></i></div>
+          <div class="bar me" style="--w:70%"><span>M-Automotive</span><span>€&nbsp;84,70 <span data-en="per hour">per uur</span></span><i></i></div>
         </div>
-        <p class="src" data-en="All amounts excl. VAT. Source garage and dealer: <a href='https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto' target='_blank' rel='noopener'>ANWB, 2026</a>.">Alle bedragen excl. btw. Bron garage en dealer: <a href="https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto" target="_blank" rel="noopener">ANWB, 2026</a>.</p>
+        <p class="src" data-en="All amounts incl. VAT. Garage and dealer: <a href='https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto' target='_blank' rel='noopener'>ANWB, 2026</a>, converted to incl. VAT.">Alle bedragen incl. btw. Garage en dealer: <a href="https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto" target="_blank" rel="noopener">ANWB, 2026</a>, omgerekend naar incl. btw.</p>
       </div>
       <div>
         <h2 data-en="I come to you.">Ik kom naar jou toe.</h2>
