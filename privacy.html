@@ -7,9 +7,9 @@
 <meta name="description" content="Privacyverklaring van M-Automotive: welke gegevens worden verwerkt, waarom, hoe lang en welke rechten je hebt.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://www.m-automotive.eu/privacy.html">
-<meta name="theme-color" content="#010101">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%23010101'/%3E%3Ctext x='90' y='128' font-family='Arial Black,Arial' font-size='110' font-weight='900' fill='%23E8232B' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23010101'/%3E%3Ctext x='16' y='23' font-family='Arial Black,Arial' font-size='20' font-weight='900' fill='%23E8232B' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F0E0D">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="publicsans400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -23,17 +23,17 @@
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:600;font-display:swap;src:url(publicsans600.woff2) format('woff2')}
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:700;font-display:swap;src:url(publicsans700.woff2) format('woff2')}
 :root{
-  --black:#010101;
-  --rule-dark:#23282C;
-  --chrome:#C7CCD1;
-  --chrome-dim:#7E868D;
-  --chrome-faint:#8A9299;
-  --paper:#DEE2E3;
-  --paper-2:#E9EBEC;
-  --ink:#0C0F11;
-  --ink-soft:#3A4147;
+  --black:#0F0E0D;
+  --rule-dark:rgba(246,243,238,.13);
+  --chrome:#F6F3EE;
+  --chrome-dim:rgba(246,243,238,.68);
+  --chrome-faint:rgba(246,243,238,.6);
+  --paper:#F6F3EE;
+  --paper-2:#EDE7DE;
+  --ink:#151412;
+  --ink-soft:#625D56;
   --rule:#1A2024;
-  --red:#B5121B;
+  --red:#C8161E;
   --red-br:#E8232B;
   --maxw:900px;
   --pad:clamp(18px,4.5vw,56px);
@@ -41,7 +41,6 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{
   background:var(--paper);
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
   color:var(--ink);
   font-family:'Public Sans',system-ui,sans-serif;
   font-size:17px;line-height:1.62;
@@ -64,15 +63,15 @@ a{color:inherit}
 
 /* kop */
 .head{background:var(--black);color:var(--chrome);padding:clamp(40px,6vw,72px) 0}
-.head .lbl{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.11em;text-transform:uppercase;color:var(--chrome-faint)}
-.head h1{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(32px,6vw,60px);line-height:.98;letter-spacing:-.015em;color:#F2F4F5;margin:14px 0 12px}
+.head .lbl{font-size:15px;color:var(--chrome-faint)}
+.head h1{font-weight:700;font-size:clamp(32px,6vw,60px);line-height:.98;letter-spacing:-.015em;color:#F2F4F5;margin:14px 0 12px}
 .head p{color:var(--chrome-dim);max-width:60ch;font-size:16.5px}
 
 /* inhoud */
-main{padding:clamp(36px,5vw,64px) 0 clamp(48px,6vw,80px);border-top:3px solid var(--ink)}
+main{padding:clamp(36px,5vw,64px) 0 clamp(48px,6vw,80px)}
 section{margin-bottom:clamp(30px,4vw,46px)}
 h2{
-  font-family:'Anton',sans-serif;font-weight:400;
+  font-weight:700;letter-spacing:-.02em;
   font-size:clamp(22px,3vw,30px);line-height:1.05;letter-spacing:-.01em;
   margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid rgba(12,15,17,.25);
 }
@@ -83,7 +82,7 @@ ul{margin:0 0 14px 20px;color:var(--ink-soft)}
 li{margin-bottom:6px}
 .data{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:16px}
 .data th,.data td{text-align:left;padding:11px 12px;border-bottom:1px solid rgba(12,15,17,.22);vertical-align:top}
-.data th{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);font-weight:500;width:34%}
+.data th{font-size:15px;color:var(--ink-soft);font-weight:500;width:34%}
 .data td{color:var(--ink-soft)}
 .note{border-left:3px solid var(--red);background:var(--paper-2);padding:14px 18px;margin:16px 0;font-size:15.5px;color:var(--ink-soft)}
 .note b{color:var(--ink)}
@@ -94,10 +93,10 @@ li{margin-bottom:6px}
 }
 
 /* footer */
-.foot{background:var(--black);color:var(--chrome-dim);border-top:3px solid var(--red);padding:40px 0 28px;font-size:15px}
+.foot{background:var(--black);color:var(--chrome-dim);padding:40px 0 28px;font-size:15px}
 .foot a{color:var(--chrome)}
 .foot a:hover{color:var(--red-br)}
-.foot__bar{border-top:1px solid var(--rule-dark);margin-top:26px;padding-top:16px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--chrome-faint);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+.foot__bar{border-top:1px solid var(--rule-dark);margin-top:26px;padding-top:16px;font-size:13px;color:var(--chrome-faint);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -106,7 +105,7 @@ li{margin-bottom:6px}
 <header class="nav">
   <div class="nav__in">
     <a class="nav__brand" href="index.html">
-      <img class="nav__mark" src="emblemnav.png" alt="" width="83" height="40" aria-hidden="true">
+      <img class="nav__mark" src="emblemnav-t.png" alt="" width="83" height="40" aria-hidden="true">
       <span><b>M</b>-Automotive</span>
     </a>
     <a class="nav__back" href="index.html">Terug naar de site</a>
@@ -115,7 +114,7 @@ li{margin-bottom:6px}
 
 <div class="head">
   <div class="wrap">
-    <p class="lbl">Laatst bijgewerkt: 15 augustus 2026</p>
+    <p class="lbl">Laatst bijgewerkt: 21 december 2026</p>
     <h1>Privacyverklaring</h1>
     <p>Hieronder staat welke gegevens M-Automotive van je verwerkt, waarom dat gebeurt, hoe lang ze bewaard blijven en wat je rechten zijn.</p>
   </div>
@@ -171,6 +170,7 @@ li{margin-bottom:6px}
       <p>Je gegevens worden niet verkocht en niet gebruikt voor reclame. Ze worden alleen gedeeld met partijen die nodig zijn om het werk te kunnen doen:</p>
       <ul>
         <li><strong>Calendly</strong> — voor het inplannen van afspraken. Dit is een Amerikaans bedrijf, waardoor je gegevens buiten de Europese Unie worden verwerkt. Calendly hanteert daarvoor de standaardcontractbepalingen van de Europese Commissie.</li>
+        <li><strong>WhatsApp</strong>: als je via WhatsApp contact opneemt. WhatsApp is onderdeel van Meta.</li>
         <li><strong>De hostingpartij van deze website</strong> — voor het beschikbaar houden van de site.</li>
         <li><strong>De boekhouder en de Belastingdienst</strong> — voor de financiële administratie.</li>
         <li><strong>Leveranciers van onderdelen</strong> — uitsluitend voor zover nodig om onderdelen te kunnen bestellen of onder garantie te laten vallen.</li>

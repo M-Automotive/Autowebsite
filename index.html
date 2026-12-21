@@ -230,6 +230,8 @@ details p{padding:0 0 22px;color:var(--muted)}
 .cal{background:var(--cream);border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4);min-height:680px}
 .cal noscript p{padding:28px;color:var(--ink)}
 
+@media(max-width:899px){.about img{aspect-ratio:16/10}.film{aspect-ratio:4/3}.film img{object-position:50% 20%}}
+
 /* footer */
 footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
 .foot{display:grid;gap:34px;border-top:1px solid var(--night-line);padding-top:48px}
@@ -308,17 +310,17 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
       <h2 data-en="What customers say">Wat klanten zeggen</h2>
       <div class="revs">
         <figure class="rev">
-          <div class="st" aria-label="5 sterren">★★★★★</div>
+          <div class="st" aria-label="5 sterren" data-en-aria="5 stars">★★★★★</div>
           <q>Mees, de eigenaar, is vriendelijk, denkt mee en weet duidelijk waar hij mee bezig is. Ook de prijs-kwaliteitverhouding is uitstekend.</q>
           <cite>Jan, <span data-en="service and bumper damage">onderhoud en schade aan voorbumper</span></cite>
         </figure>
         <figure class="rev">
-          <div class="st" aria-label="5 sterren">★★★★★</div>
+          <div class="st" aria-label="5 sterren" data-en-aria="5 stars">★★★★★</div>
           <q>Ik heb mijn olie laten vervangen waarna de beste man er achter kwam dat mijn stabilisatie stangen niet meer goed waren. Hij heeft dit in goed overleg besteld en de zelfde dag nog op mijn auto gezet.</q>
           <cite>Djoshua, <span data-en="oil change">olie verversen</span></cite>
         </figure>
         <figure class="rev">
-          <div class="st" aria-label="5 sterren">★★★★★</div>
+          <div class="st" aria-label="5 sterren" data-en-aria="5 stars">★★★★★</div>
           <q>Ik stond met pech en hij stopte om te helpen, wie doet dit nog? Duidelijke uitleg gekregen over wat en hoe qua diagnose en reparatie.</q>
           <cite>Aziz, <span data-en="breakdown">pech onderweg</span></cite>
         </figure>
@@ -551,7 +553,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
   });
 
   /* ---- voorrijkosten-schuifje ---- */
-  var START=25, FREE=25, PER=0.64, VAT=1.21;
+  var START=25, FREE=25, PER=0.77/1.21, VAT=1.21;
   var r=document.getElementById('mRange'),
       amt=document.getElementById('mAmt'),
       vat=document.getElementById('mVat'),
