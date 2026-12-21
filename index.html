@@ -38,8 +38,8 @@
   --ink:#151412;
   --muted:#625D56;
   --line:#DCD4C8;
-  --red:#C8161E;
-  --red-hover:#DF252D;
+  --red:#D2191F;
+  --red-hover:#E3292F;
   --sans:'Public Sans',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -89,7 +89,7 @@ p + p{margin-top:14px}
 /* header */
 header .wrap{display:flex;align-items:center;gap:22px;height:84px;border-bottom:1px solid var(--night-line);background-clip:content-box}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:'Anton',sans-serif;font-size:23px;letter-spacing:.01em;color:var(--cream);white-space:nowrap;margin-right:auto}
-.brand b{color:#E8232B;font-weight:400}
+.brand b{color:var(--red);font-weight:400}
 .brand img{height:38px;width:auto}
 .htel{text-decoration:none;color:var(--cream-dim);font-weight:500;font-size:15px;white-space:nowrap}
 .htel:hover{color:var(--cream)}
@@ -197,7 +197,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 /* statement */
 .statement{padding:48px 0 24px;text-align:center}
 .statement p.big{font-size:clamp(46px,9vw,124px);font-weight:700;letter-spacing:-.05em;line-height:1}
-.statement p.big em{font-style:normal;color:#E8232B}
+.statement p.big em{font-style:normal;color:var(--red)}
 .statement .sub{font-size:19px;color:var(--cream-dim);max-width:34em;margin:28px auto 0}
 
 /* about */
@@ -272,7 +272,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <button type="button" class="lang__b is-on" data-lang="nl" aria-pressed="true">NL</button>
         <button type="button" class="lang__b" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <a class="btn small" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a>
+      <a class="btn small" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a>
     </div>
   </header>
 
@@ -284,7 +284,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
           <h1 data-en="Your car fixed on your own driveway.<span>Often as soon as today or tomorrow.</span>">Je auto gemaakt op je eigen oprit.<span>Vaak vandaag of morgen al.</span></h1>
           <p class="lead" data-en="Servicing, repairs and diagnostics right outside your door. You know the price up front. No dropping the car off, no waiting room.">Onderhoud, reparatie en diagnose bij jou voor de deur. Je weet vooraf wat het kost. Geen auto wegbrengen, geen wachtkamer.</p>
           <div class="cta">
-            <a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a>
+            <a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a>
             <a class="tel" href="tel:+31625251151" data-en="or call 06 25 25 11 51">of bel 06 25 25 11 51</a>
           </div>
         </div>
@@ -339,7 +339,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <p data-en="Taking time off, dropping the car off, arranging a lift back. And then hoping the bill isn't too bad.">Vrij nemen, de auto wegbrengen, iemand regelen die je ophaalt. En dan maar hopen dat de rekening meevalt.</p>
         <div class="compare">
           <div><span data-en="Average garage">Gemiddelde garage</span><span>€&nbsp;85 <span class="muted" data-en="per hour">per uur</span></span></div>
-          <div><span data-en="Dealer">Dealer</span><span data-en="over €&nbsp;100 per hour">ruim €&nbsp;100 per uur</span></div>
+          <div><span data-en="Dealer">Dealer</span><span data-en="over €&nbsp;100 per hour">meer dan €&nbsp;100 per uur</span></div>
           <div class="me"><span>M-Automotive</span><span>€&nbsp;70 <span data-en="per hour">per uur</span></span></div>
         </div>
         <p class="src" data-en="All amounts excl. VAT. Source garage and dealer: <a href='https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto' target='_blank' rel='noopener'>ANWB, 2026</a>.">Alle bedragen excl. btw. Bron garage en dealer: <a href="https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto" target="_blank" rel="noopener">ANWB, 2026</a>.</p>
@@ -348,7 +348,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <h2 data-en="I come to you.">Ik kom naar jou toe.</h2>
         <p data-en="With tools, diagnostic equipment and parts. You carry on with your day, I fix your car. I explain what I find before I do anything.">Met gereedschap, uitleesapparatuur en onderdelen. Jij gaat door met je dag, ik maak je auto. Wat ik vind, leg ik eerst uit voordat ik iets doe.</p>
         <p data-en="At home, at work or wherever the car is. Anywhere in the Netherlands, Belgium and western Germany.">Thuis, op je werk of waar de auto staat. In heel Nederland, België en West-Duitsland.</p>
-        <div class="cta"><a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a></div>
+        <div class="cta"><a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a></div>
       </div>
     </div>
   </section>
@@ -360,7 +360,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
       <div>
         <h2 data-en="Warning light on? <em>For €&nbsp;78,65 you know what it is.</em>">Lampje aan? <em>Voor €&nbsp;78,65 weet je wat het is.</em></h2>
         <p data-en="I read out the car, take my own measurements and find the cause. You get the answer in plain language, with honest advice: repair it, keep an eye on it, or leave it alone.">Ik lees de auto uit, meet na en zoek de oorzaak. Je krijgt de uitkomst in normale taal, met een eerlijk advies: repareren, in de gaten houden, of niks doen.</p>
-        <div class="cta"><a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a></div>
+        <div class="cta"><a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a></div>
       </div>
     </div>
   </section>
@@ -417,7 +417,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <div class="step"><h3 data-en="I come to you">Ik kom naar je toe</h3><p data-en="With tools, equipment and parts. You do not have to go anywhere.">Met gereedschap, apparatuur en onderdelen. Jij hoeft nergens heen.</p></div>
         <div class="step"><h3 data-en="You pay what we agreed">Je betaalt wat we afspraken</h3><p data-en="Clear about hours and materials up front. If anything extra comes up, you decide.">Vooraf duidelijk over uren en materiaal. Komt er iets extra's bij, dan beslis jij.</p></div>
       </div>
-      <div class="cta"><a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a></div>
+      <div class="cta"><a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a></div>
     </div>
   </section>
 
@@ -442,7 +442,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <p data-en="The love for cars has always been there, and it keeps me learning: new systems, new makes, new techniques. Working mobile was a deliberate choice: nobody enjoys dropping their car off and waiting around. <strong>You get on with your day while I make your car road-safe again.</strong>">De liefde voor auto's is er altijd geweest, en daardoor blijf ik leren: nieuwe systemen, nieuwe merken, nieuwe technieken. Mobiel werken was een bewuste keuze: niemand heeft zin om z'n auto weg te brengen en te wachten. <strong>Jij doet je ding, ik maak je auto ondertussen weer rijveilig.</strong></p>
         <p data-en="<strong>If I cannot do something, or do not have the tools for it, I will simply say so.</strong> If a repair does not make financial sense, you will hear that too. Still want it done? Then we will do it."><strong>Kan ik iets niet, of heb ik het gereedschap er niet voor? Dan zeg ik dat gewoon.</strong> Is een reparatie financieel niet slim, dan hoor je dat ook. Wil je het daarna alsnog? Dan doen we het.</p>
         <p data-en="Mees, owner of M-Automotive">Mees, eigenaar van M-Automotive</p>
-        <div class="cta"><a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a></div>
+        <div class="cta"><a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a></div>
       </div>
     </div>
   </section>
@@ -459,7 +459,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
     <details><summary data-en="Is my area within reach?">Kom je ook bij mij?</summary><p data-en="I work across the Netherlands, Belgium and western Germany. Use the slider above to see the call-out cost, or message me your postcode.">Ik werk in heel Nederland, België en West-Duitsland. Met het schuifje hierboven zie je de voorrijkosten, of app even je postcode.</p></details>
     <details><summary data-en="Can you come outside 07:00 to 20:00?">Kan het ook buiten 07:00 tot 20:00?</summary><p data-en="By arrangement. Just call or send a message.">In overleg. Bel of app even.</p></details>
     <details><summary data-en="Are there any offers?">Zijn er acties?</summary><p data-en="Regularly: a discount on the minor service, or sharp prices on fitting CarPlay or a dashcam. Just ask when you book.">Regelmatig: korting op de kleine beurt of scherpe prijzen op het inbouwen van CarPlay of een dashcam. Vraag ernaar bij het plannen van je afspraak.</p></details>
-    <div class="cta"><a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a></div>
+    <div class="cta"><a class="btn" href="#afspraak" data-en="Have Mees come over">Laat Mees langskomen</a></div>
   </div>
 </section>
 
@@ -490,7 +490,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
 
       <div class="cal" id="calendly">
         <div class="calendly-inline-widget"
-             data-url="https://calendly.com/mvs-automotive/aanvraag?hide_gdpr_banner=1&amp;hide_landing_page_details=1&amp;background_color=f6f3ee&amp;text_color=151412&amp;primary_color=c8161e"
+             data-url="https://calendly.com/mvs-automotive/aanvraag?hide_gdpr_banner=1&amp;hide_landing_page_details=1&amp;background_color=f6f3ee&amp;text_color=151412&amp;primary_color=d2191f"
              data-resize="true"
              style="min-width:320px;width:100%;height:680px;"></div>
         <noscript><p>Zet JavaScript aan om de agenda te zien, of bel <a href="tel:+31625251151">06 25 25 11 51</a>.</p></noscript>
