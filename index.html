@@ -45,7 +45,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--light);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
@@ -53,7 +53,7 @@ a{color:inherit}
 @media(min-width:720px){.wrap{padding:0 40px}}
 
 /* type */
-h1,h2,h3{font-weight:700;letter-spacing:-.03em;line-height:1.08}
+h1,h2,h3{text-wrap:balance;font-weight:700;letter-spacing:-.03em;line-height:1.08}
 h1{font-size:clamp(40px,6vw,74px);line-height:1.02;letter-spacing:-.04em}
 h1 span{display:block;font-weight:400;font-size:.5em;letter-spacing:-.02em;line-height:1.25;margin-top:.45em;color:var(--cream-dim)}
 h2{font-size:clamp(30px,3.9vw,44px)}
@@ -262,7 +262,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
 <div class="dark">
   <header>
     <div class="wrap">
-      <a class="brand" href="#top"><img src="emblemnav.png" alt="" width="83" height="40" aria-hidden="true"><span><b>M</b>-Automotive</span></a>
+      <a class="brand" href="#top"><img src="emblemnav-t.png" alt="" width="83" height="40" aria-hidden="true"><span><b>M</b>-Automotive</span></a>
       <a class="htel" href="tel:+31625251151">06 25 25 11 51</a>
       <div class="lang" role="group" aria-label="Taal / Language">
         <button type="button" class="lang__b is-on" data-lang="nl" aria-pressed="true">NL</button>
@@ -292,7 +292,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
 
       <div class="nums">
         <div><b>4,9<span class="stars" aria-hidden="true">★★★★★</span></b><span data-en="on Google, 17 reviews">op Google, 17 reviews</span></div>
-        <div><b>€ 84,70</b><span data-en="per hour, incl. VAT">per uur, incl. btw</span></div>
+        <div><b>€&nbsp;84,70</b><span data-en="per hour, incl. VAT">per uur, incl. btw</span></div>
         <div><b data-en="7 days">7 dagen</b><span data-en="a week, 07:00 to 20:00">per week, 07:00 tot 20:00</span></div>
       </div>
     </div>
@@ -334,9 +334,9 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
         <h2 data-en="The garage costs you half a day.">De garage kost je een halve dag.</h2>
         <p data-en="Taking time off, dropping the car off, arranging a lift back. And then hoping the bill isn't too bad.">Vrij nemen, de auto wegbrengen, iemand regelen die je ophaalt. En dan maar hopen dat de rekening meevalt.</p>
         <div class="compare">
-          <div><span data-en="Average garage">Gemiddelde garage</span><span>€ 85 <span class="muted" data-en="per hour">per uur</span></span></div>
-          <div><span data-en="Dealer">Dealer</span><span data-en="over € 100 per hour">ruim € 100 per uur</span></div>
-          <div class="me"><span>M-Automotive</span><span>€ 70 <span data-en="per hour">per uur</span></span></div>
+          <div><span data-en="Average garage">Gemiddelde garage</span><span>€&nbsp;85 <span class="muted" data-en="per hour">per uur</span></span></div>
+          <div><span data-en="Dealer">Dealer</span><span data-en="over €&nbsp;100 per hour">ruim €&nbsp;100 per uur</span></div>
+          <div class="me"><span>M-Automotive</span><span>€&nbsp;70 <span data-en="per hour">per uur</span></span></div>
         </div>
         <p class="src" data-en="All amounts excl. VAT. Source garage and dealer: <a href='https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto' target='_blank' rel='noopener'>ANWB, 2026</a>.">Alle bedragen excl. btw. Bron garage en dealer: <a href="https://www.anwb.nl/auto/autokosten/onderhoudskosten-auto" target="_blank" rel="noopener">ANWB, 2026</a>.</p>
       </div>
@@ -354,7 +354,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
     <div class="wrap diag">
       <img src="motorkap.jpg" alt="Motorkap open tijdens een diagnose op locatie" data-en-alt="A bonnet open during an on-site diagnosis" width="1000" height="625" loading="lazy">
       <div>
-        <h2 data-en="Warning light on? <em>For € 78,65 you know what it is.</em>">Lampje aan? <em>Voor € 78,65 weet je wat het is.</em></h2>
+        <h2 data-en="Warning light on? <em>For €&nbsp;78,65 you know what it is.</em>">Lampje aan? <em>Voor €&nbsp;78,65 weet je wat het is.</em></h2>
         <p data-en="I read out the car, take my own measurements and find the cause. You get the answer in plain language, with honest advice: repair it, keep an eye on it, or leave it alone.">Ik lees de auto uit, meet na en zoek de oorzaak. Je krijgt de uitkomst in normale taal, met een eerlijk advies: repareren, in de gaten houden, of niks doen.</p>
         <div class="cta"><a class="btn" href="#afspraak" data-en="Book an appointment">Plan een afspraak</a></div>
       </div>
@@ -382,18 +382,18 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
       <h2 class="rule" data-en="What it costs">Wat het kost</h2>
       <div class="prices">
         <div>
-          <div class="price"><div class="k" data-en="Labour<small>Per hour, including extra work on site</small>">Manuren<small>Per uur, ook voor extra werk op locatie</small></div><div class="p">€ 84,70<small data-en="€ 70,00 excl. VAT">€ 70,00 excl. btw</small></div></div>
-          <div class="price"><div class="k" data-en="Diagnosis<small>Finding the cause</small>">Diagnose<small>Oorzaak vaststellen</small></div><div class="p">€ 78,65<small data-en="€ 65,00 excl. VAT">€ 65,00 excl. btw</small></div></div>
+          <div class="price"><div class="k" data-en="Labour<small>Per hour, including extra work on site</small>">Manuren<small>Per uur, ook voor extra werk op locatie</small></div><div class="p">€&nbsp;84,70<small data-en="€&nbsp;70,00 excl. VAT">€&nbsp;70,00 excl. btw</small></div></div>
+          <div class="price"><div class="k" data-en="Diagnosis<small>Finding the cause</small>">Diagnose<small>Oorzaak vaststellen</small></div><div class="p">€&nbsp;78,65<small data-en="€&nbsp;65,00 excl. VAT">€&nbsp;65,00 excl. btw</small></div></div>
           <div class="price"><div class="k" data-en="Materials<small>Parts and fluids, no margin on top</small>">Materialen<small>Onderdelen en vloeistoffen, zonder marge</small></div><div class="p" data-en="at cost">inkoopprijs</div></div>
-          <div class="price"><div class="k" data-en="Call-out<small>Up to 25 km, then € 0,77 per km</small>">Voorrijden<small>Tot 25 km, daarna € 0,77 per km</small></div><div class="p">€ 30,25<small data-en="€ 25,00 excl. VAT">€ 25,00 excl. btw</small></div></div>
+          <div class="price"><div class="k" data-en="Call-out<small>Up to 25 km, then €&nbsp;0,77 per km</small>">Voorrijden<small>Tot 25 km, daarna €&nbsp;0,77 per km</small></div><div class="p">€&nbsp;30,25<small data-en="€&nbsp;25,00 excl. VAT">€&nbsp;25,00 excl. btw</small></div></div>
           <p class="note" data-en="All prices include VAT.">Alle prijzen inclusief btw.</p>
         </div>
 
         <div class="meter">
           <h3 data-en="What does the call-out cost?">Wat kost het voorrijden?</h3>
           <p class="meter__sub" data-en="Distance from Papendrecht. Slide to see.">Afstand vanaf Papendrecht. Schuif en zie het meteen.</p>
-          <div class="meter__amt" id="mAmt">€ 30,25</div>
-          <div class="meter__vat" id="mVat">€ 25,00 excl. btw</div>
+          <div class="meter__amt" id="mAmt">€&nbsp;30,25</div>
+          <div class="meter__vat" id="mVat">€&nbsp;25,00 excl. btw</div>
           <div class="meter__row"><span data-en="One-way distance">Afstand enkele reis</span><b id="mKm">25 km</b></div>
           <input type="range" id="mRange" min="0" max="200" step="5" value="25" aria-label="Afstand in kilometers" data-en-aria="Distance in kilometres" aria-describedby="mAmt">
           <div class="meter__leg"><span>0 km</span><span>100 km</span><span>200 km</span></div>
@@ -497,7 +497,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
     <div class="wrap">
       <div class="foot">
         <div>
-          <a class="brand" href="#top"><img src="emblemfoot.png" alt="" width="108" height="52" aria-hidden="true"><span><b>M</b>-Automotive</span></a>
+          <a class="brand" href="#top"><img src="emblemfoot-t.png" alt="" width="108" height="52" aria-hidden="true"><span><b>M</b>-Automotive</span></a>
           <p data-en="A car mechanic who comes to you. Servicing, repairs and diagnostics at your location.">Automonteur aan huis. Onderhoud, reparatie en diagnose op jouw locatie.</p>
         </div>
         <div>
@@ -558,7 +558,7 @@ footer{padding:56px 0 34px;font-size:15px;color:var(--cream-dim)}
       km=document.getElementById('mKm'),
       calc=document.getElementById('mCalc');
   var lang='nl';
-  function euro(n){return '\u20ac '+n.toFixed(2).replace('.',',');}
+  function euro(n){return '\u20ac\u00a0'+n.toFixed(2).replace('.',',');}
   function update(){
     var s=METER[lang];
     var d=parseInt(r.value,10);
